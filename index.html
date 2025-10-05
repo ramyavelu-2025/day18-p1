@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Management System (HR Dashboard)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f4f7fc;
+      margin: 40px;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #0066cc;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 260px;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    }
+    button {
+      background: #0066cc;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      margin: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #004d99;
+    }
+    pre {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Employee Management System </h1>
+
+  <div style="text-align:center;">
+    <button onclick="showEmployees()">Show Employees</button>
+    <button onclick="addNewEmployee()">Add New Employee</button>
+    <button onclick="showTotalSalary()">Calculate Total Salary</button>
+  </div>
+
+  <div class="container" id="employeeCards"></div>
+  <pre id="output"></pre>
+
+  <script src="./P1.js"></script>
+</body>
+</html>
